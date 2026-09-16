@@ -5,8 +5,8 @@ Analytics Engineer & Data Analyst based in Spain. I build end-to-end data pipeli
 ## 🔭 What I'm working on
 
 - **Analytics Engineering** — dbt, BigQuery, Medallion Architecture, dimensional modeling, SCD Type 2
-- **AI & LLM workflows** — LLM orchestration with Claude and GPT-4, agentic systems, FastAPI
 - **Data pipelines** — ETL/ELT, Airflow, CI/CD with GitHub Actions
+- **AI & LLM workflows** — LLM orchestration with Claude and GPT-4, agentic systems, FastAPI
 - **Product analytics** — funnel analysis, cohort retention, MRR, churn modeling
 
 ## 🛠️ Tech I work with
