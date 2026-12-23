@@ -1,6 +1,6 @@
 # Hi, I'm Roberto 👋
 
-Analytics Engineer & Data Analyst based in Spain. I build end-to-end data pipelines and AI-powered solutions that turn raw data into business decisions.
+Product Data Analyst & Analytics Engineer based in Spain. I build end-to-end data pipelines and AI-powered solutions that turn raw data into business decisions.
 
 ## 🔭 What I'm working on
 
